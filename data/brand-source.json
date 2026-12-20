@@ -1,0 +1,9 @@
+{
+  "asset": "assets/network-of-ngos-historical-logo.jpg",
+  "status": "Historical emblem; current official branding not independently verified.",
+  "source": "Network of NGOs 2016 Consumer Power Journal flyer",
+  "source_url": "https://2020.networkngott.com/wp-content/uploads/2020/03/2016-journal-Flyer.pdf",
+  "extraction": "Original embedded JPEG extracted unchanged from the user-provided flyer PDF, first page.",
+  "sha256": "23d4ff8f86c9a0dd495657b46ce839497488019a6156e6937b26c89b7fd7b5c2",
+  "corroboration": "The same central emblem appears on the Network's 2024 16 Days of Activism press-release letterhead provided by the user."
+}
