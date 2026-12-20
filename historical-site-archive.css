@@ -1,0 +1,20 @@
+/* nngo-historical-site-pages:managed */
+.archive-navwrap{flex-wrap:wrap;gap:16px}
+.archive-intro{padding-bottom:30px}
+.archive-intro h1{font-size:clamp(40px,6.1vw,82px);line-height:1.06;margin:0 0 20px}
+.archive-intro h2,.archive-record h2{font-size:clamp(28px,3.5vw,44px);line-height:1.12}
+.archive-notice{padding:15px 18px;border-left:4px solid var(--gold);background:#f5f0e7;margin:18px 0}
+.archive-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.archive-toc a{border:1px solid var(--line);border-radius:10px;padding:13px 15px;color:var(--green);font-weight:700;background:white}
+.archive-content{padding-top:0;max-width:1100px}
+.archive-record{padding:26px 0 34px;border-top:1px solid var(--line);scroll-margin-top:110px}
+.archive-record p+p{margin-top:12px}
+.archive-record li{margin:8px 0;color:var(--muted)}
+.archive-record ul{padding-left:24px}
+.archive-record .textlink{overflow-wrap:anywhere}
+.archive-projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px;margin:16px 0}
+.archive-projects article{background:white;border:1px solid var(--line);border-radius:16px;padding:20px}
+.archive-contacts{background:#eef2eb;border-radius:14px;padding:18px 24px;overflow-wrap:anywhere}
+.archive-contacts dt{font-weight:700;margin-top:10px;color:var(--green)}
+.archive-contacts dd{margin:4px 0 12px;color:var(--muted)}
+@media(max-width:530px){.archive-record{scroll-margin-top:145px}.archive-navwrap .btn{font-size:12px;padding:8px 12px}.archive-toc,.archive-projects{grid-template-columns:1fr}}
