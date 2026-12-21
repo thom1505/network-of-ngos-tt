@@ -7,6 +7,26 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="styles.css">
 <script src="app.js" defer></script>
+<!-- nngo-home-photos-style:start -->
+<style>
+.home-photos{display:grid;gap:26px}
+.home-photos .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.home-photos .section-head h2{margin-bottom:12px}
+.home-photos .section-head .btn{flex:none}
+.home-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.home-photo{margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.home-photo a{display:block;background:#efeee6}
+.home-photo img{display:block;width:100%;height:240px;object-fit:contain;transition:filter .15s}
+.home-photo a:hover img{filter:brightness(.92)}
+.home-photo figcaption{padding:20px 22px 24px}
+.home-photo time{color:var(--teal);font-size:12px;font-weight:700}
+.home-photo h3{margin:8px 0 0}
+.home-photos .source-note{margin-top:0}
+@media(max-width:900px){.home-photo-grid{gap:12px}.home-photo img{height:190px}.home-photo figcaption{padding:16px}}
+@media(max-width:720px){.home-photos .section-head{align-items:flex-start;flex-direction:column;gap:12px}.home-photo-grid{grid-template-columns:1fr;gap:16px}.home-photo img{height:auto;max-height:320px}.home-photos .section-head .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.home-photo img{transition:none}}
+</style>
+<!-- nngo-home-photos-style:end -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,6 +54,17 @@
 </div>
 </section>
 <div class="facts"><div><strong>1984</strong><span>Year founded</span></div><div><strong>14</strong><span>Founding members</span></div><div><strong>National</strong><span>Scope of advocacy</span></div><div class="fact-source">Historical facts<br><a href="https://2020.networkngott.com/board-members/">Leadership archive ↗</a></div></div>
+<!-- nngo-home-photos:start -->
+<section id="photos" class="section home-photos" aria-labelledby="photos-heading">
+<div class="section-head"><div><h2 id="photos-heading">In pictures</h2><p>Selected moments from the Network's public activity archive.</p></div><a class="btn primary" href="photo-library/index.html">View photo library <span aria-hidden="true">&#8599;</span></a></div>
+<div class="home-photo-grid">
+<figure class="home-photo"><a href="photo-library/images/2026-07-10-book-reading.webp" aria-label="Open book reading image"><img src="photo-library/images/2026-07-10-book-reading.webp" width="1024" height="700" alt="Image associated with the book reading and conversation with Dr Margaret Gill" loading="lazy" decoding="async"></a><figcaption><time datetime="2026-07-10">10 July 2026</time><h3>Book reading and conversation with Dr Margaret Gill</h3></figcaption></figure>
+<figure class="home-photo"><a href="photo-library/images/2026-04-06-archived-post.webp" aria-label="Open archived public post image"><img src="photo-library/images/2026-04-06-archived-post.webp" width="1024" height="537" alt="Image from the public post dated 6 April 2026" loading="lazy" decoding="async"></a><figcaption><time datetime="2026-04-06">6 April 2026</time><h3>Archived public post</h3><p>Event not independently identified.</p></figcaption></figure>
+<figure class="home-photo"><a href="photo-library/images/2026-02-25-iwd-rally.webp" aria-label="Open International Women’s Day rally announcement"><img src="photo-library/images/2026-02-25-iwd-rally.webp" width="720" height="900" alt="International Women’s Day rally announcement" loading="lazy" decoding="async"></a><figcaption><time datetime="2026-02-25">25 February 2026</time><h3>International Women's Day rally announcement</h3></figcaption></figure>
+</div>
+<p class="source-note">Three images recovered from a public third-party directory. This is a partial archive, not the complete Facebook feed. <a href="photo-library/source-inventory.csv">Photo source inventory</a>.</p>
+</section>
+<!-- nngo-home-photos:end -->
 <section id="about" class="section about">
 <div class="section-head"><div class="eyebrow">Our identity</div><h2>Building a society<br>where everyone belongs.</h2></div>
 <div><p>Founded in 1984, the Network's historical mission has centred on equal rights and opportunities, support for women's organisations, and participation in the democratic process.</p><p>Its public archive documents work involving policy advocacy, mentoring, leadership development, economic empowerment and collaboration across civil society.</p><a class="textlink" href="https://2020.networkngott.com/about-us/">Read the historical organisational profile ↗</a></div>
@@ -101,7 +132,7 @@
 </section>
 <section id="updates" class="section updates">
 <div class="section-head"><div class="eyebrow">Get connected</div><h2>News, events &amp; community</h2></div>
-<div class="updates-grid"><article><h3>Social media</h3><p>The historical Facebook page is referenced by UWI and CANARI. Public posts were not accessible during verification on 20 December 2026.</p><a class="btn secondary" href="https://www.facebook.com/networkofngos">Visit Facebook ↗</a></article><article><h3>Upcoming events</h3><p>No upcoming events have been independently verified for this draft. Add dates, registration links and approved announcements once supplied by the organisation.</p></article><article><h3>Member organisations</h3><p>A current membership roster has not been supplied. Publish a searchable directory after the Network confirms the member organisations and their public contact details.</p></article></div>
+<div class="updates-grid"><article><h3>Social media</h3><p>The historical Facebook page is referenced by UWI and CANARI. The direct Facebook feed was not accessible during verification on 20 December 2026. Three public images were subsequently recovered through a third-party directory.</p><a class="btn secondary" href="https://www.facebook.com/networkofngos">Visit Facebook ↗</a></article><article><h3>Upcoming events</h3><p>No upcoming events have been independently verified for this draft. Add dates, registration links and approved announcements once supplied by the organisation.</p></article><article><h3>Member organisations</h3><p>A current membership roster has not been supplied. Publish a searchable directory after the Network confirms the member organisations and their public contact details.</p></article></div>
 </section>
 <section id="contact" class="section contact">
 <div><div class="eyebrow">Contact the Network</div><h2>Let's build<br>a more equitable future.</h2><p>Historical institutional listings identify the following organisational email. Confirm it before using this draft as an official contact channel.</p><a class="btn primary" href="mailto:networkngott@gmail.com">networkngott@gmail.com ↗</a></div>
@@ -109,7 +140,7 @@
 </section>
 <section id="sources" class="section sources">
 <div class="section-head"><div class="eyebrow">Transparency</div><h2>Sources and verification</h2></div>
-<p>This is a proposed website for organisational review, not a verified official website. Content is paraphrased from publicly accessible historical sources, not copied from the unavailable Facebook feed. No private membership data, fundraising links, personal images or credentials are included.</p>
+<p>This is a proposed website for organisational review, not a verified official website. Content is paraphrased from publicly accessible historical sources, not copied from the unavailable Facebook feed. The photo library contains three previously published images recovered from a third-party directory, with dates and source links. No private membership data, fundraising links or credentials are included.</p>
 <ul><li><a href="https://2020.networkngott.com/about-us/">Network historical organisational profile</a></li><li><a href="https://2020.networkngott.com/board-members/">Network leadership archive</a></li><li><a href="https://2020.networkngott.com/projects/">Network projects archive</a></li><li><a href="https://sta.uwi.edu/igds/tt-groups-and-organisations">UWI civil society directory</a></li><li><a href="https://hub.canari.org/sdg/gallery/view/?goal=no+poverty&amp;p=91&amp;sdg=5">CANARI project record</a></li></ul>
 <a class="textlink" href="data/facebook-public-references.json">Facebook verification record (JSON) ↗</a>
 </section>
